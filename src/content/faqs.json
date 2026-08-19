@@ -1,0 +1,380 @@
+{
+  "buy-amazon-ses-account": [
+    {
+      "question": "Is it legal to buy Amazon SES accounts?",
+      "answer": "While reselling accounts is in a gray area of AWS's Terms of Service, we advise buyers to review AWS's acceptable use policy. Accounts should only be used for legitimate, permission-based email sending. We will suspend any account used for spam or unsolicited emails. Most buyers use these accounts for legitimate business purposes, including transactional emails, marketing campaigns, and client projects."
+    },
+    {
+      "question": "How quickly will I get my account?",
+      "answer": "Most accounts are delivered within 1–6 hours of payment. Bulk orders may take up to 24 hours. You'll receive an email with an estimated delivery time immediately after purchase. For urgent needs, contact us for express delivery options."
+    },
+    {
+      "question": "Are the accounts in production or sandbox mode?",
+      "answer": "Every account we sell is in production mode. Sandbox accounts have severe sending limitations, making them unsuitable for real campaigns. We verify production mode access before delivering any account. Your account will be ready to send to any recipient immediately."
+    },
+    {
+      "question": "What happens if an account is suspended after purchase?",
+      "answer": "We offer a replacement guarantee within the stated warranty period. If your account is suspended due to a pre-existing issue (not your sending practices), we will replace it free of charge. However, our policy does not cover suspensions caused by spam or ToS violations. We provide guidance on maintaining account health to prevent suspensions."
+    },
+    {
+      "question": "Can I use these accounts with third-party mailers like Mailwizz or Sendy?",
+      "answer": "Yes. Every account includes SMTP credentials compatible with Mailwizz, Sendy, Mautic, and any other SMTP-compatible platform. Your setup guide will include configuration notes for the most popular mailers. Our support team can also help with specific integration questions."
+    },
+    {
+      "question": "Do you offer discounts for bulk orders?",
+      "answer": "Yes, we offer bulk pricing for orders of three or more accounts. Contact our team for a custom quote or check our listings for multi-account bundles. We work with agencies, resellers, and businesses that need multiple accounts."
+    },
+    {
+      "question": "What are the sending limits?",
+      "answer": "Sending limits vary by account tier. Entry-level accounts typically start at 50,000 emails per day, while higher-tier accounts can send over 200,000 per day. All account limits are clearly listed on each product page. We can also help you understand how to request limit increases for accounts that have built good sending reputation."
+    },
+    {
+      "question": "What regions are your accounts configured for?",
+      "answer": "We offer accounts in multiple AWS regions, including US-East (Virginia), US-West (Oregon), EU-West (Ireland), and AP-Southeast (Singapore). The region affects deliverability and latency for your recipients. Choose the region closest to your primary audience for optimal performance."
+    },
+    {
+      "question": "Can I use these accounts for cold email?",
+      "answer": "Yes, but with caution. Amazon SES is designed for permission-based email. If you're using cold email, you must follow best practices including:\n- Validating email addresses before sending\n- Including clear unsubscribe options\n- Following CAN-SPAM guidelines\n- Monitoring bounce and complaint rates closely\n- Warming up your IPs properly\n\nWe provide guidance on legitimate cold email practices and recommend starting with low volumes to build reputation."
+    },
+    {
+      "question": "What support do you offer after purchase?",
+      "answer": "We provide 24/7 support via live chat and email. Our team can help with:\n- SMTP configuration for any mailer\n- Domain verification\n- DKIM/SPF setup\n- Bounce and complaint handling\n- Troubleshooting connection issues\n- Understanding account limits and features\n\nWe're committed to your success and will help you get the most out of your SES account.\n\n---"
+    }
+  ],
+  "buy-aws-account": [
+    {
+      "question": "Is buying an AWS account against Amazon’s Terms of Service?",
+      "answer": "Amazon’s Terms of Service restrict the resale and transfer of accounts. Buyers should be aware of this and ensure their intended use aligns with AWS's Acceptable Use Policy. Common reasons for purchasing accounts include isolated project environments, geographic access, and development testing . We recommend reviewing AWS's terms and using the account responsibly. Our accounts are intended for legitimate business, development, and testing purposes."
+    },
+    {
+      "question": "How long does delivery take after I purchase?",
+      "answer": "Most standard orders are delivered to your email within 5–15 minutes of payment confirmation. Specialty orders, like those with Port 25 open or bulk packages, may take up to a few hours. We will proactively communicate any delays."
+    },
+    {
+      "question": "What if my AWS account gets suspended after purchase?",
+      "answer": "Our replacement policy covers issues that arise from our sourcing or delivery process. Suspensions resulting from the buyer's actions—such as policy violations or restricted activities—are not covered. If you experience any access issues, contact our support team immediately for assistance."
+    },
+    {
+      "question": "Can I add my own payment method and billing information?",
+      "answer": "Yes. Once you receive the account, you have full access to change the billing settings. We recommend adding your own payment method and configuring billing alerts as soon as you log in."
+    },
+    {
+      "question": "Do your AWS accounts include the Free Tier?",
+      "answer": "The AWS Free Tier is available for the first 12 months of an account's existence . Whether a purchased account still has Free Tier benefits depends on its age. We clearly state in our listings if the Free Tier is still active and do not advertise it for accounts where it has expired."
+    },
+    {
+      "question": "Can I use one AWS account for multiple projects?",
+      "answer": "Yes, and for many situations, this is an AWS best practice. While AWS Organizations allows you to manage multiple accounts, a single account can support isolated environments using separate VPCs, IAM policies, and resource tags . It's common for teams to manage development, staging, and production environments within a single account this way."
+    },
+    {
+      "question": "What regions are your accounts configured for?",
+      "answer": "Most of our accounts default to US East (N. Virginia), which is AWS's most feature-rich region. You can note a regional preference at checkout for certain account types, but if you require a specific primary region, please contact us before placing your order."
+    },
+    {
+      "question": "Are your accounts safe and secure?",
+      "answer": "Yes. We source accounts that have clean billing histories and no prior flags or suspensions . We recommend immediately changing credentials and enabling MFA after receiving the account to ensure only you have access.\n\n---"
+    }
+  ],
+  "buy-aws-marketplace-account": [
+    {
+      "question": "Can anyone use AWS Marketplace as a buyer?",
+      "answer": "Yes. Anyone with an AWS account can use AWS Marketplace as a buyer . If you don't have an account, you can sign up for one."
+    },
+    {
+      "question": "What are the requirements to become a buyer in AWS Marketplace?",
+      "answer": "To use AWS Marketplace as a buyer, you need an active AWS account with a valid payment method. Some products may have additional requirements."
+    },
+    {
+      "question": "What are the benefits of buying a pre-verified AWS Marketplace account?",
+      "answer": "Buying a pre-verified account gives you immediate access to AWS Marketplace without the registration and verification process. This is especially helpful for international users who may face verification delays."
+    },
+    {
+      "question": "What is consolidated billing in AWS Marketplace?",
+      "answer": "AWS Marketplace integrates directly with your existing AWS billing system, providing a unified view of all cloud spending . This cuts out the hassle of managing separate billing processes across multiple vendors ."
+    },
+    {
+      "question": "Can I use free trials with my AWS Marketplace account?",
+      "answer": "Yes. Many products in AWS Marketplace offer free trials, allowing you to quickly go from proof-of-concept to production . These are accessible using your AWS account."
+    },
+    {
+      "question": "What are Private Offers in AWS Marketplace?",
+      "answer": "Private Offers allow you to negotiate custom pricing and terms with vendors for volume purchases . This is useful for enterprises with specific procurement requirements."
+    },
+    {
+      "question": "What payment options are available in AWS Marketplace?",
+      "answer": "AWS Marketplace offers flexible pricing options including free trial, hourly, monthly, annual, multi-year, and Bring Your Own License (BYOL) models . Billing is handled by AWS and charges appear on your AWS bill .\n\n---"
+    }
+  ],
+  "buy-azure-account": [
+    {
+      "question": "Does buying an Azure account violate Microsoft's Terms of Service?",
+      "answer": "Microsoft's Terms of Service restrict the transfer and resale of subscriptions. Buyers should review these terms and the Acceptable Use Policy before purchasing. While many use these accounts for legitimate reasons like isolated development or project-specific billing, it's crucial to be aware of platform policies. We recommend reading Microsoft's current terms before you buy."
+    },
+    {
+      "question": "How quickly will I receive my account after purchase?",
+      "answer": "Standard accounts are delivered via our automated system within 5–20 minutes of payment confirmation. Special orders, such as those with Port 25 open or bulk packages, may take a few hours. We will proactively communicate any delays."
+    },
+    {
+      "question": "What happens if my Azure account is suspended?",
+      "answer": "Our replacement policy covers issues related to our sourcing or delivery process within the specified coverage period. We do not cover suspensions resulting from the buyer's actions, such as policy violations or abuse. If you have any access issues, contact our support team immediately for investigation and guidance."
+    },
+    {
+      "question": "Can I use a purchased Azure account for a production application?",
+      "answer": "Yes. The accounts we sell are standard Microsoft Azure subscriptions with full access to all Azure services, making them suitable for development, testing, and production workloads. For production accounts, we recommend adding your own payment method after your first login to ensure uninterrupted service."
+    },
+    {
+      "question": "Do your Azure accounts include the $200 free trial credit?",
+      "answer": "The $200 free credit is for new Azure accounts that have never activated a free trial. Whether a purchased account includes this credit depends on its history. Our product listings clearly state if an account includes free credits. We do not advertise credits for accounts where the trial has already been used."
+    },
+    {
+      "question": "Can I add team members to the Azure account after purchase?",
+      "answer": "Yes. You can use Azure's Role-Based Access Control (RBAC) to invite other users and assign them specific permissions. This allows you to give developers, analysts, and other team members the exact level of access they need."
+    },
+    {
+      "question": "What's the difference between an Azure account and an Azure subscription?",
+      "answer": "An Azure account is the identity (email and credentials) used to log in. An Azure subscription is the billing entity tied to that account where you deploy resources and track costs. One account can manage multiple subscriptions. When you buy from us, you receive a working account with an active subscription, ready for use."
+    },
+    {
+      "question": "Can I use one Azure account for multiple projects?",
+      "answer": "Yes. You can create multiple resource groups and subscriptions within a single account. Azure allows you to organize resources using resource groups, tags, and management groups. Many organizations manage development, staging, and production environments within the same account using these organizational tools.\n\n---"
+    }
+  ],
+  "buy-digitalocean-account": [
+    {
+      "question": "Is it legal to buy a DigitalOcean account?",
+      "answer": "Purchasing cloud accounts exists in a legal gray area, depending on local laws and the platform's Terms of Service. DigitalOcean's ToS prohibits transferring accounts without their permission. Typically, buyers purchase accounts for legitimate purposes, such as deploying applications and using their own billing methods. We recommend reviewing DigitalOcean's current ToS and consulting a legal professional if you have compliance concerns. After purchase, you should add your own payment information and operate the account as your own."
+    },
+    {
+      "question": "How quickly will I receive my DigitalOcean account?",
+      "answer": "Most orders are fulfilled within 1 to 6 hours after payment. For specialized accounts, like those with Port 25 open or high credit, delivery may take up to 24 hours. We will notify you if there are any delays. If you have an urgent deadline, please contact our support team about express delivery options before placing your order."
+    },
+    {
+      "question": "What if my account doesn't work after delivery?",
+      "answer": "If you receive a non-functional account (e.g., login fails, account is suspended, or resources cannot be created), we will provide a full replacement or refund. Please contact our support team within 72 hours of delivery with your order reference and a description of the issue. We will resolve all legitimate complaints promptly."
+    },
+    {
+      "question": "Can I buy multiple DigitalOcean accounts?",
+      "answer": "Yes. We regularly handle bulk orders for agencies, development teams, and resellers. These orders often qualify for custom pricing, so please contact us to discuss volume discounts and delivery logistics before placing a large order. We can also arrange for staggered delivery if you prefer to have accounts provisioned over time."
+    },
+    {
+      "question": "Do credit-loaded accounts work in all regions?",
+      "answer": "Yes. DigitalOcean credits are linked to your account balance, not your geographic location. You can use credits to deploy Droplets in any of DigitalOcean's global data center regions, including New York, San Francisco, Amsterdam, Singapore, London, and Sydney. The credits function identically regardless of the region you choose."
+    },
+    {
+      "question": "What is a Port 25 Open account and do I need one?",
+      "answer": "Port 25 is the standard port for sending outbound email (SMTP). To prevent spam, DigitalOcean blocks this port on all new accounts by default. You need Port 25 open if you plan to run an email server, send bulk email campaigns, or set up transactional email services (like Postfix or Mailcow). Our Port 25 Open accounts have this block removed, allowing you to configure and operate mail servers immediately without requesting manual approval from DigitalOcean support."
+    },
+    {
+      "question": "How should I secure my account after purchase?",
+      "answer": "After your first login, you should immediately secure your account. First, change the password to something strong and unique. Second, enable two-factor authentication with your authenticator app. Third, add your email address as the recovery contact. Fourth, add your own payment method if you plan to use the account beyond its existing credits. Finally, review the team settings to ensure no unauthorized users have access. These steps take less than 10 minutes and significantly improve your account's security."
+    },
+    {
+      "question": "Can I use one DigitalOcean account for multiple projects?",
+      "answer": "Yes. You can create multiple Droplets, Spaces, and other resources within a single account. DigitalOcean allows you to organize resources using tags, projects, and team permissions. Many developers manage development, staging, and production environments within the same account, using tags and naming conventions to keep things organized.\n\n---"
+    }
+  ],
+  "buy-google-cloud-account": [
+    {
+      "question": "Is it legal to buy Google Cloud accounts?",
+      "answer": "While Google's Terms of Service restrict the resale of accounts, buying them from third-party providers is a common practice for legitimate business purposes. The main priority is to use the account for lawful activities that comply with Google's Acceptable Use Policy. We suggest you review Google's terms to ensure your intended use follows their guidelines."
+    },
+    {
+      "question": "How quickly will I receive my account after purchase?",
+      "answer": "Most accounts are delivered instantly, usually within 5–15 minutes of payment confirmation. Bulk or specialty orders may take slightly longer due to additional setup. We will notify you of any delays."
+    },
+    {
+      "question": "What happens if my account gets suspended?",
+      "answer": "Our replacement policy covers accounts that have access issues within the specified warranty period. If you experience a suspension, contact our support team immediately. We will investigate the issue and provide a replacement if the fault is on our end. Please note that accounts suspended for violating Google's policies (e.g., spamming or other abuse) are not eligible for replacement."
+    },
+    {
+      "question": "Can I use these accounts for multiple projects?",
+      "answer": "Yes. Google Cloud accounts support multiple projects under a single billing profile. Each project's resources and IAM are isolated, allowing you to run separate workloads for different teams or billing centers within one account."
+    },
+    {
+      "question": "Do these accounts include free trial credits?",
+      "answer": "Some accounts come with Google Cloud's $300 free trial credits, which will be clearly noted in the product listing. The availability of these credits depends on the account's region and Google's current promotional terms. We are transparent about credit status and do not use misleading \"up to\" language."
+    },
+    {
+      "question": "Can I upgrade my account plan later?",
+      "answer": "Yes. You will have full control to upgrade your billing plan, add payment methods, and adjust quotas after purchase. Many customers start with a trial account and then transition to a full billing plan."
+    },
+    {
+      "question": "What kind of support do you offer after the sale?",
+      "answer": "We provide 24/7 support via live chat and email to assist with login problems, credential questions, and getting started. For complex technical Google Cloud questions, we may direct you to Google's official documentation or support, but we will continue to assist you with any account-level issues."
+    },
+    {
+      "question": "What regions are your accounts configured for?",
+      "answer": "Most of our accounts default to us-central1 (Iowa) or us-east1 (South Carolina), which are Google Cloud's most feature-rich regions. You can note a regional preference at checkout for certain account types, but if you require a specific primary region, please contact us before placing your order.\n\n---"
+    }
+  ],
+  "buy-kamatera-account": [
+    {
+      "question": "What makes Kamatera different from cloud providers like AWS or DigitalOcean?",
+      "answer": "Kamatera's main advantage is its granular resource configuration. You can set the CPU, RAM, and storage independently, rather than choosing from pre-set plans. This ensures you only pay for the resources your workload needs. With over 20 years of operating history and first-class support for Windows Server, Kamatera is also an excellent fit for enterprise and .NET workloads that other cloud platforms may not accommodate as well."
+    },
+    {
+      "question": "How quickly will my Kamatera account be delivered after purchase?",
+      "answer": "Standard orders are typically fulfilled within 1 to 12 hours of payment confirmation, with most delivered in 1 to 6 hours. We will proactively notify you if your order is taking longer. For urgent orders, please contact our support team before purchasing, as we can often prioritize fulfillment."
+    },
+    {
+      "question": "When does the $100 trial credit start?",
+      "answer": "Kamatera's 30-day trial period begins at account creation, not first use. The accounts we deliver are newly created and tested, ensuring the trial window is fully available from your first login. This means you won't lose trial time to signup delays."
+    },
+    {
+      "question": "What if the account doesn't work?",
+      "answer": "If you experience any issues, contact our support team within 72 hours of delivery. Please provide your order reference and a description of the problem. We will offer a replacement account or a full refund—the choice is yours. We consider a non-working account a delivery failure on our part and will resolve it promptly."
+    },
+    {
+      "question": "Can I run Windows Server workloads on a purchased Kamatera account?",
+      "answer": "Yes, Kamatera natively supports Windows Server 2012 R2, 2016, 2019, and 2022, with licensing included in the hourly price. Once we deliver your account, you can deploy Windows Server instances in any supported region. This makes these accounts ideal for .NET development, MSSQL databases, and Remote Desktop Services."
+    },
+    {
+      "question": "Can I buy multiple Kamatera accounts for my team or agency?",
+      "answer": "Absolutely. We regularly handle bulk orders for development agencies, hosting resellers, and DevOps teams that need multiple accounts for various projects. Volume pricing is often available for these orders, so please contact us before purchasing to discuss discounts and delivery."
+    },
+    {
+      "question": "Do I need a Port 25 Open account if I use an external email provider like SendGrid or Mailgun?",
+      "answer": "No. If you route email through a managed provider like SendGrid, Mailgun, or Amazon SES, those services use their own infrastructure for delivery. Your Kamatera account's Port 25 status is irrelevant in this case. You only need a Port 25 Open account if you intend to run a mail server on a Kamatera instance and send email directly from it over Port 25."
+    },
+    {
+      "question": "What data center regions are available?",
+      "answer": "Kamatera has 21 data centers across four continents, including locations in the US (New York, Dallas, Los Angeles, Miami), Canada (Toronto), Europe (Amsterdam, Frankfurt, London), the Middle East (Tel Aviv, Petah Tikva), and Asia (Hong Kong). This global coverage allows you to deploy infrastructure close to your users for optimal performance.\n\n---"
+    }
+  ],
+  "buy-linode-account": [
+    {
+      "question": "Is it safe to buy a Linode account from a third-party seller?",
+      "answer": "Yes, but only if you purchase from a reputable seller with a proven track record. The main risk involves sellers offering compromised, suspended, or fraudulently created accounts. We prevent this by manually verifying each account, performing health checks before delivery, and offering a replacement guarantee. Avoid sellers with impossibly low prices, and instead look for those with verifiable reviews, clear policies, and responsive support."
+    },
+    {
+      "question": "What's the difference between a standard Linode account and one with credit?",
+      "answer": "A standard Linode account is a regular account ready for your payment method. A credit account comes pre-loaded with a specific amount of cloud credits, allowing you to use resources up to that balance without adding a payment card. Credit accounts are great for budget-controlled projects or testing environments where you'd prefer not to link payment information."
+    },
+    {
+      "question": "Can I transfer the Linode account ownership after purchase?",
+      "answer": "Although Linode does not have an official mechanism for transferring account ownership, we provide you with the full login credentials upon purchase. We will then guide you through changing the email, password, and security settings to ensure the account is entirely under your control. This gives you complete ownership and operational control from the moment of delivery."
+    },
+    {
+      "question": "How quickly will I receive my account after ordering?",
+      "answer": "Most standard orders are delivered within 30–60 minutes. During peak hours or for specialized orders (such as accounts with Port 25 open or a high credit balance), delivery may take a few hours. For bulk orders, we will provide a specific delivery timeline at checkout and keep you updated on any delays."
+    },
+    {
+      "question": "What if the account stops working after I receive it?",
+      "answer": "We offer a 24-hour replacement guarantee. If your account becomes inaccessible, is suspended, or fails to function as described within 24 hours of delivery, contact our support team for a free replacement. We stand behind every account we sell and will make it right if it doesn't work."
+    },
+    {
+      "question": "Do you offer bulk pricing for multiple Linode accounts?",
+      "answer": "Yes, we offer discounted pricing for bulk orders. We frequently work with agencies, resellers, and other businesses that require multiple accounts. These orders receive preferential pricing and dedicated account management. Please contact us via live chat or our contact form to discuss your needs."
+    },
+    {
+      "question": "Can I use a purchased Linode account for email marketing?",
+      "answer": "Yes, but only with a \"Port 25 open\" Linode account. These accounts allow you to configure an SMTP server for email delivery immediately. Standard accounts have Port 25 blocked by default, and you would need to contact Linode/Akamai support to open it. Our Port 25 open accounts come with this restriction already lifted, making them ready for email server deployment from day one."
+    },
+    {
+      "question": "What data center regions are available?",
+      "answer": "Linode has 11 global data centers across North America (Atlanta, Chicago, Dallas, Fremont, Miami, Newark, Toronto), Europe (Frankfurt, London, Milan, Stockholm), and Asia-Pacific (Mumbai, Singapore, Sydney, Tokyo). You can choose your preferred region during instance deployment after logging in.\n\n---"
+    }
+  ],
+  "buy-oracle-cloud-account": [
+    {
+      "question": "Why buy an Oracle Cloud account instead of creating one?",
+      "answer": "Oracle Cloud's signup process can be complex and unreliable. Many users face issues like credit card declines (especially with prepaid and some international cards), failed phone number verifications, and accounts getting stuck in a \"pending\" state. In certain regions, rejection rates are high even with valid information. Buying a pre-verified account is a reliable way to bypass this uncertainty and get started quickly."
+    },
+    {
+      "question": "What is the OCI Always Free Tier and is it included?",
+      "answer": "Oracle's Always Free Tier offers resources that are permanently free, not just part of a trial. This includes two AMD-based VMs, four Ampere A1 ARM cores (with 24 GB of RAM), 200 GB of block storage, two Autonomous Databases, and more. Yes, every account we deliver has the Always Free Tier active and ready to use, which is a primary reason they are in high demand."
+    },
+    {
+      "question": "How long does delivery take after I place my order?",
+      "answer": "Standard orders are fulfilled within 1 to 12 hours of payment confirmation, with most arriving within six hours. We will notify you if your order is taking longer than expected. If your project is time-sensitive, please message our support team before ordering, and we can often prioritize your fulfillment."
+    },
+    {
+      "question": "What happens if the account doesn't work after delivery?",
+      "answer": "If you encounter any issues, contact our support team within 72 hours of delivery with your order reference and a description of the problem. We will provide a full replacement account or a refund, whichever you prefer. We have a straightforward policy for non-functional accounts and will resolve the issue promptly."
+    },
+    {
+      "question": "Can I use a purchased Oracle Cloud account for commercial projects?",
+      "answer": "Yes. Once you've secured the account (changed the password, set up MFA, and added your payment method), it's your personal Oracle Cloud tenancy. You can deploy production workloads, host commercial applications, and use all services according to Oracle's Terms of Service. We recommend reviewing OCI's ToS for any restrictions specific to your project."
+    },
+    {
+      "question": "Do your Oracle Cloud credit accounts really include $300 in credits?",
+      "answer": "Yes. Oracle provides new accounts with $300 in trial credits for the first 30 days. Our accounts are delivered with these credits intact and the trial period unactivated, so you receive the full 30 days from your first login. The credit amount and validity period are clearly stated in each listing."
+    },
+    {
+      "question": "Is a Port 25 Open account necessary for all email use cases?",
+      "answer": "No, it's only required if you plan to send outbound email directly from your Oracle Cloud instance using SMTP Port 25. If you use a third-party service like SendGrid, Mailgun, or Amazon SES, those services handle delivery, and your Port 25 status on OCI is irrelevant. You only need a Port 25 Open account if you're running your own mail transfer agent (like Postfix or Exim) on an OCI compute instance."
+    },
+    {
+      "question": "What data center regions are available?",
+      "answer": "Oracle Cloud has global data center regions across the Americas (US East, US West, Canada, Brazil), Europe (UK, Germany, Netherlands, France, Switzerland), the Middle East (UAE, Saudi Arabia), and Asia-Pacific (Australia, India, Japan, South Korea, Singapore). You can choose your preferred home region during order placement or after login.\n\n---"
+    }
+  ],
+  "buy-ovhcloud-account": [
+    {
+      "question": "Is it safe to buy an OVHcloud account from you?",
+      "answer": "Yes. We have years of experience in the digital account marketplace and a strong record of buyer satisfaction. Every account is quality-checked before delivery, and our replacement guarantee protects you in the rare case of an issue. Our support team is active 24/7 to assist you after your purchase."
+    },
+    {
+      "question": "How quickly will I receive my OVHcloud account?",
+      "answer": "Account delivery typically occurs within 1–4 hours of payment confirmation. During peak periods or for specialized requests (like Port 25 open accounts), delivery may take up to 12 hours. We will notify you if your order requires additional processing time."
+    },
+    {
+      "question": "Will my OVHcloud account work for all services, such as dedicated servers and public cloud?",
+      "answer": "Yes, the standard accounts we sell have full access to all service tiers, including VPS, Public Cloud, Dedicated Servers, Object Storage, and Domain services. If you need a specific service pre-enabled, please mention it at checkout."
+    },
+    {
+      "question": "Can I buy OVHcloud accounts in bulk for my agency or team?",
+      "answer": "Absolutely. We offer discounts for orders of 5 or more accounts. Contact us via Telegram before ordering to discuss your needs. We regularly work with agencies that manage multiple client environments and require bulk accounts."
+    },
+    {
+      "question": "What happens if my OVHcloud account is suspended after purchase?",
+      "answer": "Our replacement policy covers access issues and suspensions that occur within the guarantee window specified at checkout. We will replace any account suspended through no fault of your own. However, suspensions resulting from prohibited activities like spamming, abuse, or other violations of OVHcloud's terms of service are not covered. We recommend reviewing OVHcloud's acceptable use policy before you begin."
+    },
+    {
+      "question": "Do you sell OVHcloud accounts with pre-loaded cloud credits?",
+      "answer": "Yes, we offer OVHcloud credit accounts as a separate product. These accounts come with credits, allowing you to deploy resources without immediately adding a payment method. Please check our credit account section or contact support for current inventory."
+    },
+    {
+      "question": "Can I use these OVHcloud accounts for email marketing?",
+      "answer": "Standard accounts have Port 25 blocked by default in line with OVHcloud's policy. If you require SMTP capabilities, you will need to purchase our Port 25 open OVHcloud account variant. These are available in limited quantities, so please contact us to confirm availability before ordering."
+    },
+    {
+      "question": "What data center regions are available?",
+      "answer": "OVHcloud has over 40 data centers across four continents, including locations in Europe (France, Germany, UK, Poland), North America (Canada, US), Asia-Pacific (Singapore, Australia), and others. You can choose your preferred region during service deployment after logging in.\n\n---"
+    }
+  ],
+  "buy-upcloud-account": [
+    {
+      "question": "What makes UpCloud's storage different from standard cloud storage?",
+      "answer": "UpCloud's MaxIOPS storage uses direct-attached NVMe SSDs, avoiding shared storage pools or IOPS throttling. In contrast, standard cloud storage often relies on shared systems where performance can vary depending on other users' activity. MaxIOPS eliminates this issue, providing consistently high I/O performance ideal for demanding database workloads and real-world applications. This is why experienced developers choose UpCloud for I/O-sensitive projects."
+    },
+    {
+      "question": "How quickly will I get my UpCloud account after ordering?",
+      "answer": "Standard orders are delivered within 1–12 hours of payment confirmation, with most arriving in 1–6 hours. During peak times or for special orders, delivery might take longer, and we'll let you know if that happens. For urgent orders, please contact our support team before you buy, and we'll prioritize your request."
+    },
+    {
+      "question": "What does the $25 trial credit on UpCloud cover?",
+      "answer": "The $25 credit is enough to run UpCloud's entry-level cloud server (1 vCPU / 1GB RAM / 25GB MaxIOPS storage) for about 8 months, or a mid-range server (2 vCPU / 2GB RAM) for about 4 weeks. This makes it ideal for prototyping, development, performance testing, and evaluating the platform. All accounts we sell come with this credit active and unused."
+    },
+    {
+      "question": "What if my account doesn't work?",
+      "answer": "If your account isn't working, contact our support team within 72 hours of delivery. Please include your order reference number and a description of the problem. We will provide a full replacement or a refund, whichever you prefer. While most deliveries go smoothly, we're always ready to fix any issues that arise."
+    },
+    {
+      "question": "Can I order multiple UpCloud accounts?",
+      "answer": "Yes, we regularly handle bulk orders for agencies, development teams, and resellers. Volume discounts are often available, and we can coordinate delivery across multiple accounts. Please contact us before placing a large order to discuss pricing and logistics."
+    },
+    {
+      "question": "Do UpCloud accounts work in all data center regions?",
+      "answer": "Yes, a single UpCloud account allows you to deploy servers in any of their 12+ global data center locations, including Helsinki, Frankfurt, Amsterdam, London, Singapore, Chicago, New York, Sydney, Warsaw, Madrid, Dubai, and São Paulo. You select the region when deploying a server, not at the account level. Any credits on your account can be used in any region."
+    },
+    {
+      "question": "Do I need a Port 25 Open account if I use a third-party email service?",
+      "answer": "No. If you route email through a provider like Postmark, Mailgun, SendGrid, or Amazon SES, they handle SMTP delivery. Your server's Port 25 status is irrelevant in this case. You only need a Port 25 Open account if you intend to run your own mail server and send outbound email directly from your UpCloud instance over Port 25."
+    },
+    {
+      "question": "What operating systems are supported on UpCloud?",
+      "answer": "UpCloud supports a wide range of operating systems, including various Linux distributions (Ubuntu, Debian, CentOS, Fedora, Rocky Linux, AlmaLinux) and FreeBSD. Windows Server is not natively supported on UpCloud.\n\n---"
+    }
+  ]
+}
