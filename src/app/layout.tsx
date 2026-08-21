@@ -39,6 +39,9 @@ export const metadata: Metadata = {
     title: `${SITE_CONFIG.name} – ${SITE_CONFIG.tagline}`,
     description: SITE_CONFIG.description,
   },
+  verification: {
+    google: "Oflsg-DLK7rdaFBIYL1m5fY9rvO3A85_hBoRCDk4LQg",
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
