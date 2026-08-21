@@ -8,8 +8,8 @@
  */
 export const SITE_CONFIG = {
   name: "BuyAwcAccount",
-  domain: "buyawcaccount.com",
-  url: "https://buyawcaccount.com",
+  domain: "buyawsaccount.com",
+  url: "https://buyawsaccount.com",
   tagline: "Verified Cloud Accounts, Delivered Fast",
   description:
     "BuyAwcAccount.com is a cloud-account marketplace where you can browse verified AWS, Google Cloud, Azure, DigitalOcean and other provider accounts, compare variants, and order securely through Telegram.",
